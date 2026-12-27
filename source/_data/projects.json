@@ -17,7 +17,7 @@
     "status": "已归档",
     "featured": true,
     "tags": ["Hexo", "CTF", "GitHub Pages"],
-    "link": "https://github.com/GeeekerK/old_geeekerk.github.io"
+    "link": "/archives/"
   },
   {
     "name": "Grain",
